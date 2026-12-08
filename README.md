@@ -17,7 +17,8 @@
 7. [Пригласить помощника (collaborator)](#6-пригласить-помощника-collaborator)
 8. [Свой домен (по желанию)](#7-свой-домен-по-желанию)
 9. [Если что-то не работает](#если-что-то-не-работает)
-10. [Файлы проекта](#файлы-проекта)
+10. [Видео и статьи](#видео-и-статьи)
+11. [Файлы проекта](#файлы-проекта)
 
 ## Как это устроено
 
@@ -131,6 +132,13 @@
 - **Pages CMS просит Install GitHub App, хотя оно установлено.** Проверьте, что в https://github.com/settings/installations у Pages CMS в доступе есть нужный репозиторий.
 - **Pages CMS — белая страница.** См. примечание про VPN в разделе 4.
 - **Адрес `username.github.io/название/` вместо `username.github.io`.** Репозиторий назван не по шаблону `username.github.io`; переименуйте его в **Settings → General → Repository name**.
+
+## Видео и статьи
+
+- 🎥 [Getting started with GitHub Pages for beginners](https://www.youtube.com/watch?v=b2r9Cdvssi0) — короткое видео от GitHub (на английском, можно включить автоперевод субтитров).
+- 📄 [Пошаговая инструкция: как сделать бесплатный сайт на GitHub Pages](https://www.reg.ru/blog/poshagovaya-instruktsiya-kak-sdelat-besplatnyj-sajt-na-github-pages/) — статья на русском от Рег.ру.
+- 📄 [Быстрый старт GitHub Pages](https://docs.github.com/ru/pages/quickstart) — официальная документация на русском.
+- 📄 [Документация Pages CMS](https://pagescms.org/docs/) — на английском; видеоуроков у Pages CMS нет.
 
 ## Файлы проекта
 
