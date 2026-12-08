@@ -11,6 +11,6 @@ links:
   - label: Free hosting compared
     url: hosting.html
   - label: Как сделать такую страницу
-    url: https://github.com/nmiroshnichenko/nmiroshnichenko.github.io#readme
+    url: https://github.com/nmiroshnichenko/business-card-template#readme
 ---
 Этот текст можно править прямо с телефона: в приложении GitHub или в редакторе Pages CMS.

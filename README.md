@@ -6,6 +6,8 @@
 
 Пример: https://nmiroshnichenko.github.io/
 
+> Чтобы сделать такой же сайт себе, используйте шаблон **https://github.com/nmiroshnichenko/business-card-template** — в нём эта же инструкция и кнопка **Use this template**.
+
 ## Содержание
 
 1. [Как это устроено](#как-это-устроено)
@@ -43,7 +45,7 @@
 
 ## 2. Создать свой сайт из шаблона
 
-1. Войдите в свой аккаунт GitHub и откройте репозиторий-шаблон.
+1. Войдите в свой аккаунт GitHub и откройте шаблон: https://github.com/nmiroshnichenko/business-card-template
 2. Нажмите зелёную кнопку **Use this template → Create a new repository**.
 3. **Owner** — ваш аккаунт.
 4. **Repository name** — строго `ваш-username.github.io` (например, `masha.github.io`).
