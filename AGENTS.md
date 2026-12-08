@@ -18,6 +18,7 @@ Personal business-card site served by GitHub Pages at https://nmiroshnichenko.gi
 | `_config.yml` | Jekyll config: default layout for every page, and files excluded from publishing. |
 | `.pages.yml` | Pages CMS config: which files are editable and which fields the editor shows. |
 | `hosting.html` | Standalone English page comparing free hosting options. Plain HTML, no front matter, not edited via the CMS. |
+| `README.md` | Russian how-to for the site owner and friends who reuse it as a template: GitHub account, repo from template, Pages, Pages CMS, collaborators, custom domain. Excluded from publishing. |
 | `assets/images/` | Uploads from Pages CMS (created on first upload). |
 
 ## Rules
