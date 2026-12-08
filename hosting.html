@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Hosting Compared</title>
+  <meta name="description" content="Free website hosting and site builders compared: limits, custom domains, visual editing and mobile apps.">
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #2f6fed;
+      --card: #ffffff;
+      --border: #e4e2dc;
+      --yes: #1f8a4c;
+      --part: #b7791f;
+      --no: #c0392b;
+      --chip: #eef2fb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121214;
+        --fg: #f2f2f4;
+        --muted: #9a9aa2;
+        --accent: #6b9bff;
+        --card: #1b1b1f;
+        --border: #2a2a30;
+        --yes: #4cc38a;
+        --part: #e0a84a;
+        --no: #ef6b5d;
+        --chip: #22283a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back { font-size: 14px; }
+    h1 { font-size: clamp(26px, 5vw, 36px); line-height: 1.2; margin: 16px 0 8px; }
+    h2 { font-size: 22px; margin: 48px 0 12px; }
+    h3 { font-size: 18px; margin: 0; }
+    .lead { color: var(--muted); max-width: 70ch; margin: 0 0 8px; }
+    .meta { color: var(--muted); font-size: 13px; }
+
+    .types { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin-top: 20px; }
+    .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+    .box p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+
+    .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+    table { border-collapse: collapse; width: 100%; min-width: 720px; font-size: 14px; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+    tbody tr:last-child td { border-bottom: 0; }
+    td:first-child { font-weight: 600; white-space: nowrap; }
+    .y, .p, .n { font-weight: 600; white-space: nowrap; }
+    .y { color: var(--yes); }
+    .p { color: var(--part); }
+    .n { color: var(--no); }
+    .group td { background: var(--chip); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); font-weight: 600; }
+
+    .cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card .tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); margin-left: 6px; vertical-align: 2px; }
+    .card dl { margin: 12px 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; font-size: 14px; }
+    .card dt { color: var(--muted); }
+    .card dd { margin: 0; }
+    .card p { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+
+    .picks { display: grid; gap: 12px; }
+    .pick { background: var(--card); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; padding: 16px 18px; }
+    .pick h3 { margin-bottom: 6px; }
+    .pick p { margin: 0; }
+
+    .sources { font-size: 14px; color: var(--muted); padding-left: 20px; }
+    .sources li { margin: 4px 0; word-break: break-word; }
+    footer { margin-top: 48px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./">← Back to home</a>
+  <h1>Free website hosting, compared</h1>
+  <p class="lead">Where to host a simple personal page for free, and how easy each option is to edit, especially from a phone and without touching HTML.</p>
+  <p class="meta">Checked December 2026. Free tiers change often, so verify the limits on each provider's pricing page.</p>
+
+  <div class="types">
+    <div class="box">
+      <h3>Static hosting</h3>
+      <p>GitHub Pages, Cloudflare, Netlify, Vercel, GitLab/Codeberg. You keep files in Git and they serve them. You get full control, no ads, and a free custom domain, but you edit code or Markdown unless you add a Git-based CMS.</p>
+    </div>
+    <div class="box">
+      <h3>Site builders</h3>
+      <p>Notion Sites, Google Sites, WordPress.com, Wix, Carrd, Framer. You edit visually, like a document. On free plans you usually get the provider's subdomain, a badge or ads, and no custom domain.</p>
+    </div>
+  </div>
+
+  <h2>At a glance</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Free address</th>
+          <th>Own domain on free plan</th>
+          <th>Visual editor (no HTML)</th>
+          <th>Edit from phone app</th>
+          <th>Ads or branding</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="group"><td colspan="6">Static hosting</td></tr>
+        <tr>
+          <td>GitHub Pages</td>
+          <td>user.github.io</td>
+          <td class="y">Yes</td>
+          <td class="p">Via add-on CMS</td>
+          <td class="p">Raw files only</td>
+          <td class="y">None</td>
+        </tr>
+        <tr>
+          <td>Cloudflare Pages / Workers</td>
+          <td>*.pages.dev / *.workers.dev</td>
+          <td class="y">Yes</td>
+          <td class="p">Via add-on CMS</td>
+          <td class="n">No</td>
+          <td class="y">None</td>
+        </tr>
+        <tr>
+          <td>Netlify</td>
+          <td>*.netlify.app</td>
+          <td class="y">Yes</td>
+          <td class="p">Via add-on CMS</td>
+          <td class="n">No</td>
+          <td class="y">None</td>
+        </tr>
+        <tr>
+          <td>Vercel (Hobby)</td>
+          <td>*.vercel.app</td>
+          <td class="y">Yes</td>
+          <td class="p">Via add-on CMS</td>
+          <td class="n">No</td>
+          <td class="y">None</td>
+        </tr>
+        <tr>
+          <td>GitLab / Codeberg Pages</td>
+          <td>user.gitlab.io / user.codeberg.page</td>
+          <td class="y">Yes</td>
+          <td class="p">Via add-on CMS</td>
+          <td class="n">No</td>
+          <td class="y">None</td>
+        </tr>
+        <tr class="group"><td colspan="6">Site builders</td></tr>
+        <tr>
+          <td>Notion Sites</td>
+          <td>*.notion.site</td>
+          <td class="n">Paid add-on</td>
+          <td class="y">Yes, it's a doc</td>
+          <td class="y">Yes, iOS &amp; Android</td>
+          <td class="p">Notion badge</td>
+        </tr>
+        <tr>
+          <td>Google Sites</td>
+          <td>sites.google.com/view/…</td>
+          <td class="y">Yes</td>
+          <td class="y">Yes</td>
+          <td class="n">No (view only)</td>
+          <td class="y">Minimal</td>
+        </tr>
+        <tr>
+          <td>WordPress.com</td>
+          <td>*.wordpress.com</td>
+          <td class="n">Paid</td>
+          <td class="y">Yes, block editor</td>
+          <td class="y">Yes, iOS &amp; Android</td>
+          <td class="n">Ads shown</td>
+        </tr>
+        <tr>
+          <td>Wix</td>
+          <td>user.wixsite.com/site</td>
+          <td class="n">Paid</td>
+          <td class="y">Yes, drag &amp; drop</td>
+          <td class="y">Yes, iOS &amp; Android</td>
+          <td class="n">Wix ad banner</td>
+        </tr>
+        <tr>
+          <td>Carrd</td>
+          <td>*.carrd.co</td>
+          <td class="n">Paid (from ~$19/yr)</td>
+          <td class="y">Yes</td>
+          <td class="p">Mobile browser</td>
+          <td class="p">"Made with Carrd"</td>
+        </tr>
+        <tr>
+          <td>Framer</td>
+          <td>*.framer.website</td>
+          <td class="n">Paid</td>
+          <td class="y">Yes, design tool</td>
+          <td class="n">No</td>
+          <td class="p">"Made in Framer"</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Details</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>GitHub Pages <span class="tag">static</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Public repos; about 1 GB per site, soft limit of 100 GB/month traffic</dd>
+        <dt>Editing</dt><dd>Push from Git, edit in the browser (github.dev), or edit files in the GitHub Mobile app</dd>
+        <dt>Visual option</dt><dd>Pages CMS or Decap CMS gives a rich-text editor that commits to the repo</dd>
+      </dl>
+      <p>No ads and a free custom domain with HTTPS. The mobile app edits raw HTML/Markdown, not a visual page.</p>
+    </div>
+    <div class="card">
+      <h3>Cloudflare Pages / Workers <span class="tag">static</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Unlimited static requests and bandwidth; build quotas apply</dd>
+        <dt>Editing</dt><dd>Deploys from a GitHub/GitLab repo or direct upload</dd>
+        <dt>Visual option</dt><dd>Same Git-based CMS approach as GitHub Pages</dd>
+      </dl>
+      <p>Fastest global CDN of the group. Cloudflare now points new projects to Workers with static assets. Pages still works and is not being shut down.</p>
+    </div>
+    <div class="card">
+      <h3>Netlify <span class="tag">static</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Monthly usage allowance (bandwidth, builds, functions)</dd>
+        <dt>Editing</dt><dd>Git deploys, drag-and-drop folder upload</dd>
+        <dt>Visual option</dt><dd>Decap CMS (formerly Netlify CMS) integrates well</dd>
+      </dl>
+      <p>Extras like forms, redirects and branch previews are handy if the site grows.</p>
+    </div>
+    <div class="card">
+      <h3>Vercel <span class="tag">static</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Hobby plan, for non-commercial use only</dd>
+        <dt>Editing</dt><dd>Git deploys</dd>
+        <dt>Visual option</dt><dd>Git-based or headless CMS</dd>
+      </dl>
+      <p>Best suited to Next.js and other framework apps. Overkill for a one-page card.</p>
+    </div>
+    <div class="card">
+      <h3>GitLab Pages / Codeberg Pages <span class="tag">static</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Free for public projects</dd>
+        <dt>Editing</dt><dd>Git, plus GitLab's Web IDE in the browser</dd>
+      </dl>
+      <p>Alternatives if you'd rather not depend on GitHub. Codeberg is non-profit and community-run.</p>
+    </div>
+    <div class="card">
+      <h3>Notion Sites <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Unlimited published pages; one notion.site subdomain; search indexing allowed</dd>
+        <dt>Custom domain</dt><dd>Paid add-on, about $8–10/month, on top of a paid plan</dd>
+        <dt>Mobile</dt><dd>Full editing in the Notion apps; changes go live right away</dd>
+      </dl>
+      <p>The closest to "edit it like Google Docs or a to-do app". Design control is limited to Notion's blocks.</p>
+    </div>
+    <div class="card">
+      <h3>Google Sites <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Free with any Google account</dd>
+        <dt>Custom domain</dt><dd>Supported, using a domain you own</dd>
+        <dt>Mobile</dt><dd>Google's help says editing requires a computer; phones are for viewing</dd>
+      </dl>
+      <p>Very simple and clean, with Google Docs-style editing on desktop. Few design options.</p>
+    </div>
+    <div class="card">
+      <h3>WordPress.com <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>*.wordpress.com address, no plugins, ads shown to visitors</dd>
+        <dt>Editing</dt><dd>Block editor (visual), on web and mobile</dd>
+        <dt>Mobile</dt><dd>Official WordPress app for iOS and Android</dd>
+      </dl>
+      <p>Mature and good for blogs. The ads on the free plan are the main drawback for a business card.</p>
+    </div>
+    <div class="card">
+      <h3>Wix <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Hosting plus templates, wixsite.com address, Wix ad banner</dd>
+        <dt>Editing</dt><dd>Drag-and-drop editor</dd>
+        <dt>Mobile</dt><dd>Wix app (iOS/Android) can edit text, links and images</dd>
+      </dl>
+      <p>Not every editor feature is available on mobile. The free-plan URL is long.</p>
+    </div>
+    <div class="card">
+      <h3>Carrd <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>Up to 3 one-page sites on carrd.co, "Made with Carrd" badge</dd>
+        <dt>Custom domain</dt><dd>Pro Standard, about $19/year</dd>
+        <dt>Mobile</dt><dd>No app; the editor works in a mobile browser</dd>
+      </dl>
+      <p>Built for exactly this use case (one-page cards and landing pages), and the cheapest paid upgrade.</p>
+    </div>
+    <div class="card">
+      <h3>Framer <span class="tag">builder</span></h3>
+      <dl>
+        <dt>Free tier</dt><dd>framer.website subdomain with a "Made in Framer" banner</dd>
+        <dt>Editing</dt><dd>Design-tool canvas, like Figma</dd>
+        <dt>Mobile</dt><dd>No editing app</dd>
+      </dl>
+      <p>The best-looking results, but it is a design tool rather than a quick text editor.</p>
+    </div>
+  </div>
+
+  <h2>Which one fits "edit it like a doc, even from a phone"?</h2>
+  <div class="picks">
+    <div class="pick">
+      <h3>Easiest: Notion Sites</h3>
+      <p>Write and edit in the Notion app on iOS or Android and the page updates instantly. It's free on notion.site. A custom domain costs extra.</p>
+    </div>
+    <div class="pick">
+      <h3>Real site with app editing: WordPress.com or Wix</h3>
+      <p>Visual editors and official mobile apps, but free plans show ads and use the provider's subdomain.</p>
+    </div>
+    <div class="pick">
+      <h3>Keep GitHub Pages and add a visual editor: Pages CMS</h3>
+      <p>Free, no ads, and your own domain stays free. Pages CMS adds a rich-text editor in the browser, which also works on a phone, and saves each edit as a commit. It takes a one-time setup: content in Markdown plus a small config file.</p>
+    </div>
+  </div>
+
+  <h2>Sources</h2>
+  <ul class="sources">
+    <li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">GitHub Pages: usage limits</a></li>
+    <li><a href="https://github.blog/news-insights/product-news/file-editing-on-github-mobile-keeps-leveling-up/">GitHub blog: file editing on GitHub Mobile</a></li>
+    <li><a href="https://developers.cloudflare.com/workers/static-assets/migration-guides/migrate-from-pages/">Cloudflare: migrate from Pages to Workers</a></li>
+    <li><a href="https://pagescms.org/">Pages CMS</a> · <a href="https://github.com/pagescms/pagescms">GitHub repo</a></li>
+    <li><a href="https://www.notion.com/help/notion-sites-availability-and-pricing">Notion Sites: availability &amp; pricing</a></li>
+    <li><a href="https://support.google.com/sites/answer/6372874?hl=en">Google Sites: what you need to use it</a></li>
+    <li><a href="https://support.wix.com/en/article/wix-editor-editing-your-site-on-mobile">Wix: editing your site on mobile</a></li>
+    <li><a href="https://apps.apple.com/us/app/wordpress/id335703880">WordPress app on the App Store</a> · <a href="https://eseospace.com/blog/wordpress-com-plans/">WordPress.com plans (Oct 2026)</a></li>
+    <li><a href="https://tech.co/website-builders/carrd-review">Carrd review (plans and limits)</a></li>
+    <li><a href="https://www.framer.com/pricing">Framer pricing</a></li>
+  </ul>
+
+  <footer>Part of <a href="./">nmiroshnichenko.github.io</a>.</footer>
+</div>
+</body>
+</html>
