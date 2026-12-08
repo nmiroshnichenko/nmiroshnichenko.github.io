@@ -77,12 +77,12 @@
 <body>
   <main class="card">
     {% if page.photo and page.photo != "" %}
-      <img class="avatar" src="{{ page.photo | relative_url }}" alt="{{ page.name | escape }}">
+      <img class="avatar" src="{{ page.photo | relative_url }}" alt="{{ page.full_name | escape }}">
     {% elsif page.initials %}
       <div class="avatar" aria-hidden="true">{{ page.initials }}</div>
     {% endif %}
 
-    {% if page.name %}<h1>{{ page.name }}</h1>{% endif %}
+    {% if page.full_name %}<h1>{{ page.full_name }}</h1>{% endif %}
     {% if page.tagline %}<p class="tagline">{{ page.tagline }}</p>{% endif %}
     {% if page.notice and page.notice != "" %}<p class="notice">{{ page.notice }}</p>{% endif %}
 

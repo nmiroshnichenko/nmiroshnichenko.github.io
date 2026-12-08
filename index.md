@@ -1,6 +1,6 @@
 ---
 title: nmiroshnichenko
-name: nmiroshnichenko
+full_name: nmiroshnichenko
 initials: NM
 photo: ""
 tagline: Здесь будет пара слов о себе

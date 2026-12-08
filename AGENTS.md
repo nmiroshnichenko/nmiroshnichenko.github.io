@@ -13,7 +13,7 @@ Personal business-card site served by GitHub Pages at https://nmiroshnichenko.gi
 
 | Path | Purpose |
 | --- | --- |
-| `index.md` | Home page content: front matter (`title`, `name`, `initials`, `photo`, `tagline`, `notice`, `links`) plus a Markdown body. |
+| `index.md` | Home page content: front matter (`title`, `full_name`, `initials`, `photo`, `tagline`, `notice`, `links`) plus a Markdown body. |
 | `_layouts/default.html` | The only layout. All styling and HTML live here; it renders the front matter fields and `{{ content }}`. |
 | `_config.yml` | Jekyll config: default layout for every page, and files excluded from publishing. |
 | `.pages.yml` | Pages CMS config: which files are editable and which fields the editor shows. |
@@ -22,6 +22,7 @@ Personal business-card site served by GitHub Pages at https://nmiroshnichenko.gi
 
 ## Rules
 
+- Do not use Jekyll-reserved page variables as field names (`name`, `path`, `url`, `content`, `date`, `id`, `dir`, `excerpt`).
 - Keep HTML out of `index.md` and other content files; put markup and styles in `_layouts/default.html`.
 - When you add, rename or remove a front matter field, update all three places together:
   the content file, `_layouts/default.html`, and `.pages.yml`.

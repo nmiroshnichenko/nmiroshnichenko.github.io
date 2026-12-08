@@ -15,7 +15,7 @@ content:
       - name: title
         label: Заголовок вкладки браузера
         type: string
-      - name: name
+      - name: full_name
         label: Имя
         type: string
       - name: initials
