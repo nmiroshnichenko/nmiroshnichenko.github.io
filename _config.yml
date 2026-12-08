@@ -1,0 +1,15 @@
+title: nmiroshnichenko
+lang: ru
+
+# Every Markdown page uses _layouts/default.html unless it says otherwise.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Repo files that must not be published as pages.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - README.md

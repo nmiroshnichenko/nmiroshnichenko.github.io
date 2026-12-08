@@ -1,0 +1,14 @@
+---
+title: nmiroshnichenko
+name: nmiroshnichenko
+initials: NM
+photo: ""
+tagline: Здесь будет пара слов о себе
+notice: 🚧 Страница в разработке — скоро здесь появится сайт.
+links:
+  - label: GitHub
+    url: https://github.com/nmiroshnichenko
+  - label: Free hosting compared
+    url: hosting.html
+---
+Этот текст можно править прямо с телефона: в приложении GitHub или в редакторе Pages CMS.

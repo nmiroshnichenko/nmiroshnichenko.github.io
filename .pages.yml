@@ -1,0 +1,46 @@
+# Pages CMS configuration: https://pagescms.org/docs/configuration/
+# Keep the fields here in sync with the front matter in index.md
+# and the variables used in _layouts/default.html.
+
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: home
+    label: Главная страница
+    type: file
+    path: index.md
+    fields:
+      - name: title
+        label: Заголовок вкладки браузера
+        type: string
+      - name: name
+        label: Имя
+        type: string
+      - name: initials
+        label: Инициалы (если нет фото)
+        type: string
+      - name: photo
+        label: Фото
+        type: image
+      - name: tagline
+        label: Подзаголовок
+        type: string
+      - name: notice
+        label: Плашка-объявление (оставьте пустой, чтобы скрыть)
+        type: string
+      - name: links
+        label: Ссылки
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Текст
+            type: string
+          - name: url
+            label: Адрес
+            type: string
+      - name: body
+        label: Текст страницы
+        type: rich-text
